@@ -6,7 +6,7 @@
 - Lingo Wash District: neighborhood missions, partner banners, safe local progression, and community route panels.
 - Kottons Code Spades: family card room concept with educator-facing guardrails and no open chat by default.
 - Uhno: original color-card room concept with virtual-only play and no cash value.
-- Studio Hub constellation: canonical routing surface for Avalon, Lingo Legacy OS, Game143, and LingoCampus properties.
+- Studio Hub constellation: canonical routing surface for LINGO Legacy OS, Game143, and LingoCampus properties.
 
 ## Interface layers
 
