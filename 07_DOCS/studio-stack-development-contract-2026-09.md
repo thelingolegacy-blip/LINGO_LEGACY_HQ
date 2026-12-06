@@ -39,7 +39,7 @@ HTML/CSS/JS assets may be shipped as build artifacts, but the product must not b
 - analytics/observability
 
 ## Studio constellation routing
-- Avalon: Loyalty Lane Cycle, Say It Again, The Block I Grew Up On, DiceShift Hotel
+- Storyworlds & legacy IP: Loyalty Lane Cycle, Say It Again, The Block I Grew Up On, DiceShift Hotel
 - Lingo Legacy OS: LINGO, LINGOtravel, askLINGO, LINGO.ai, Loyalty Lane Apparel
 - Game143: That’s My Lingo, KottonsCode, Spades Is My Lingo, UhNo Lingo U-NO, LINGOarena, Legacy Legends: Lingo City, Doughboys Oasis, Crazy Weasol’s, Tricia’s Escape, Cashman Lingo Mania, Lingo Lion Eruptions
 - LingoCampus: learning extensions for UhNo Lingo U-NO, KottonsCode, Say It Again, and LINGOarena
