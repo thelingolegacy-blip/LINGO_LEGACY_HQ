@@ -40,7 +40,7 @@ Every property landing should provide:
 
 ## Current world families
 
-### Avalon District
+### LINGO Community District
 People, restoration, opportunity, community services, stories, workforce and neighborhood infrastructure.
 
 ### Legacy Operating City
